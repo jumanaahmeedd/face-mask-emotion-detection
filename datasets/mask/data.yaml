@@ -1,0 +1,9 @@
+path: C:\Users\juman\OneDrive\Desktop\face-mask-emotion-detection\datasets\mask
+
+
+train: train/images
+val: valid/images
+test: test/images
+names:
+  0: Mask
+  1: No Mask
