@@ -62,7 +62,7 @@ pip install -r requirements.txt
 Start the Streamlit application:
 
 ```bash
-streamlit run app/streamlit_app.py
+streamlit run app/app.py
 ```
 
 Then open your browser and go to:
